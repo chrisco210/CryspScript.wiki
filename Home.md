@@ -1,2 +1,2 @@
 # CryspScript
-CryspScript is a scripting language built within java, with easy expandability and compatibility with any Java project.  It is designed to allow for it to be implemented in existing Java projects as well as any new ones that are created.  It also has a standalone 
+CryspScript is a scripting language built within java, with easy expandability and compatibility with any Java project.  It is designed to allow for it to be implemented in existing Java projects as well as any new ones that are created.  It also has a standalone, runnable, binary that can execute scripts written to be standalone.
